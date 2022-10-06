@@ -10,7 +10,8 @@ Website example for CPW221 for course content for lecture support and practice A
 - Course to host all videos and materials. This website will make it easier for students to consume
 educational content and track their progress
 
-## Success Criteria: Majority(75%) of students will consume their content through the website
+## Success Criteria:
+- Majority (75%) of students will consume their content through the website
 
 ## User Stories
 - As a {stakeholder/role} I want to {perform some action} so that {get benefit}
